@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+    background-color: #F7F1DE;
+    font-family: "Playfair Display", serif;
+    margin: 0;
+}
+
+header {
+    background-color: #1F150C;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    color: #F7F1DE;
+    margin: 0;
+    font-size: 26px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #F7F1DE;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    padding: 8px 0;
+    transition: color 0.25s ease;
+}
+
+nav ul li a:hover {
+    color: #4A4A2A;
+}
+
+p {
+    background-color: #978F66;
+    text-align: center;
+}
+
+.bienvenida p {
+    background-color: transparent;
+    font-size: 28px;
+    color: #4A4A2A;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.tarjeta {
+    width: 180px;
+    text-align: center;
+}
+
+.tarjeta img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.boton {
+    font-family: "Playfair Display", serif;
+    cursor: pointer;
+}
