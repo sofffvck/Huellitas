@@ -80,3 +80,21 @@ p {
     font-family: "Playfair Display", serif;
     cursor: pointer;
 }
+
+.maxi {
+    text-align: center;
+}
+
+.maxi img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.maxi p {
+    background-color: transparent;
+    text-align: center;
+    font-size: 22px;
+    color: #111110;
+}
